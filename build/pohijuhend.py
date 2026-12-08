@@ -261,8 +261,9 @@ point(doc, "7.1.", "Loovtööd hinnatakse mitteeristavalt (arvestatud / mittearv
 table(doc, [("Etapp", "Hindaja", "Mida hinnatakse", "Punktid"),
             ("1", "Juhendaja (Lisa 5)", "Töö valmimise protsess; kirjalik töö või wiki", "20 + 20"),
             ("2", "Kaitsmiskomisjon (Lisa 6)", "Töö sisu ja tulemus; esitlus ja küsimustele vastamine", "20 + 20")], [1.6, 4.4, 7.4, 2.6])
-point(doc, "7.2.", "Töö on arvestatud, kui koondtulemus on vähemalt 40 punkti 80-st ja kumbki etapp vähemalt 16 punkti [VERIFY: kooli otsus]. Võistlustöö (liik F) arvestamise otsustab kaitsmiskomisjon ilma punktideta.")
-point(doc, "7.3.", "Rühmatöös hinnatakse iga liiget eraldi. Tulemus kantakse kooli infosüsteemi ja arvestatud loovtöö teema märgitakse põhikooli lõputunnistusele.")
+point(doc, "7.2.", "Töö on arvestatud, kui õpilane saab kokku vähemalt 40 punkti 80-st ning nii juhendajalt kui ka kaitsmiskomisjonilt vähemalt 16 punkti 40-st.")
+point(doc, "7.3.", "Võistlustöö (liik F) puhul punkte ei anta. Kaitsmiskomisjon otsustab diplomi või tõendi ja võistlustöö alusel, kas töö on arvestatud.")
+point(doc, "7.4.", "Rühmatöös hinnatakse iga liiget eraldi. Tulemus kantakse kooli infosüsteemi ja arvestatud loovtöö teema märgitakse põhikooli lõputunnistusele.")
 
 h1(doc, "8. Apellatsioon ja järelkaitsmine")
 point(doc, "8.1.", "Hindamisega mittenõustumisel esitab õpilane või vanem kirjaliku apellatsiooni kaitsmiskomisjoni esimehele 3 tööpäeva jooksul. Direktori moodustatud apellatsioonikomisjon teeb otsuse 5 tööpäeva jooksul.")
