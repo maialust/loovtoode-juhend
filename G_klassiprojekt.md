@@ -25,10 +25,10 @@ See kursus sisaldab ainult seda, mida vajad, kui sinu loovtöö liik on **Klassi
 
 | | |
 |---|---|
-| **Mis valmib** | Õppeaasta jooksul korraldatud õppekäikude, reiside või sündmuste sari ja klassi portfoolio. |
+| **Mis valmib** | Õppeaasta jooksul korraldatud õppekäikude, reiside või sündmuste sari ja klassi wiki. |
 | **Tegijad** | Klass või klassi rühm; iga õpilast hinnatakse eraldi |
-| **Kirjalik osa** | Iga õpilase isiklik osa 2–4 lk |
-| **Lisad** | Lisa 1, Lisa 4, Lisa 5, Lisa 6, Lisa 7, Lisa 8 |
+| **Dokumenteerimine** | Klassi wiki (Lisa 3): ühisosa + iga õpilase isiklik leht |
+| **Lisad** | Lisa 3, Lisa 4, Lisa 5, Lisa 6, Lisa 7, Lisa 8 |
 
 Loovtöö tegemine III kooliastmes on põhikooli lõpetamise tingimus (põhikooli riiklik õppekava § 15 lg 8 ja § 23 lg 1).
 
@@ -39,10 +39,10 @@ Kui tähtaeg langeb puhkepäevale, kehtib järgmine tööpäev. Juhendaja ja õp
 | Tähtaeg | Mis peab olema tehtud |
 |---|---|
 | 30. september | Klassijuhataja tutvustab liike ja juhendajaid |
-| 20. oktoober | Liik, teema ja juhendaja valitud; Lisa 4 allkirjastatud; teema registreeritud |
-| 15. detsember | 1. vahekokkuvõte: eesmärk, plaan, allikad |
-| 28. veebruar | 2. vahekokkuvõte: põhiosa või tulemuse mustand |
-| Märtsi viimane tööpäev | Lõplik töö (PDF) ja esitlus esitatud |
+| 20. oktoober | Liik, teema ja juhendaja valitud; Lisa 4 allkirjastatud; teema registreeritud; projekti wiki loodud ja link Lisas 4 |
+| 15. detsember | 1. vahekokkuvõte: wikis avaleht, eesmärgi ja kavandamise lehed; tööpäevik käib |
+| 28. veebruar | 2. vahekokkuvõte: wikis teostuse lehed |
+| Märtsi viimane tööpäev | Wiki valmis ja enam ei muutu; link ja koopia kausta nr 18; esitlus esitatud |
 | 5. aprill | Juhendaja hinnang (Lisa 5) ja kaitsmisele lubamine |
 | Aprill | Kaitsmine komisjoni ees |
 | Mai | Järelkaitsmine 8. klassis |
@@ -50,41 +50,49 @@ Kui tähtaeg langeb puhkepäevale, kehtib järgmine tööpäev. Juhendaja ja õp
 
 ## Nõuded
 
-Klass teeb õppeaasta jooksul õppekäikude, reiside või sündmuste sarja ja koondab selle portfooliosse. **Loovtööks ei piisa osalemisest:** iga õpilane kavandab, korraldab või loob vähemalt ühe projekti osa ise.
+Klass teeb õppeaasta jooksul õppekäikude, reiside või sündmuste sarja ja dokumenteerib selle klassi wikis. **Loovtööks ei piisa osalemisest:** iga õpilane kavandab, korraldab või loob vähemalt ühe projekti osa ise.
 
 1. Projekt registreeritakse 20. oktoobriks kui üks klassi teema; juhendaja on üldjuhul klassijuhataja, aineõpetajad võivad olla kaasjuhendajad.
 2. Klass lepib kokku eesmärgi, seose õppeainete või läbivate teemadega ning tööjaotuse (Lisa 4, iga õpilase vastutusala eraldi).
-3. Portfoolio võib olla digitaalne (nt Google Sites) või paberil. Ühisosas on eesmärk, käikude ja sündmuste loetelu ning kokkuvõte.
-4. Iga õpilase isiklik osa (2–4 lk või samaväärne digimaht): oma vastutusala, tema loodud materjal (nt ettekanne, ülesanded, fotoreportaaž, eelarve, kaart) ja eneseanalüüs.
+3. Klassi wikis on ühisosa (eesmärk, käikude ja sündmuste lehed, kokkuvõte) ja iga õpilase isiklik leht.
+4. Iga õpilase isiklikul lehel on tema vastutusala, tema loodud materjal (nt ettekanne, ülesanded, fotoreportaaž, eelarve, kaart) ja eneseanalüüs.
 5. Kaitsmisel esinevad kuni neljaliikmelised rühmad; iga õpilane tutvustab oma osa.
-6. Reiside isiklikke andmeid (dokumendid, terviseinfo) portfooliosse ei panda.
+6. Reiside isiklikke andmeid (dokumendid, terviseinfo) wikisse ei panda.
 
-## Kirjaliku osa ülesehitus
+## Projekti wiki
 
-Kirjalikul osal on tiitelleht (Lisa 1) ja sisukord. Põhiosa ülesehitus:
+Projekt dokumenteeritakse **wikis kogu õppeaasta jooksul**. Wiki asendab tiitellehte ja kirjalikku PDF-tööd: tiitellehe andmed on wiki avalehel ning wiki näitab nii tulemust kui ka seda, kuidas töö valmis.
 
-| Osa | Sisu |
+**Keskkond.** Valik on vaba, nt Google Sites kooli kontoga, GitHubi wiki või muu wiki-keskkond juhendaja nõusolekul. Keskkond peab olema lingiga avatav juhendajale ja kaitsmiskomisjonile ning järgima platvormi vanusepiiranguid ja kooli andmekaitse nõudeid. Soovitatav on keskkond, mis näitab muudatuste ajalugu: rühmatöös näitab see iga liikme panust.
+
+**Ajakava.**
+
+1. Wiki luuakse 20. oktoobriks ja selle link kirjutatakse kokkuleppesse (Lisa 4).
+2. Wiki täieneb kogu õppeaasta jooksul; tööpäevikut pead wiki lehel „Tööpäevik“.
+3. Vahekokkuvõtete ajal (15. detsember, 28. veebruar) vaatab juhendaja wiki üle.
+4. Märtsi viimasel tööpäeval wiki valmib ja seda enam ei muudeta. Juhendaja salvestab kausta nr 18 wiki lingi ja koopia (PDF-väljavõte või eksport).
+
+**Vormistus.**
+
+* Selge navigeerimine: menüü või külgriba; lehed on allolevas järjekorras.
+* Pealkirjade tasandid (1–3) ja lühikesed lõigud.
+* Igal pildil on allkiri ja vajadusel viide; pildil olev tekst on loetav.
+* Lingid töötavad; wiki on loetav ka telefonis.
+* Oma tegevust kirjelda mina- või meie-vormis, märkides, kes mida tegi.
+* Viited APA 7 järgi lehe lõpus või lehel „Allikad ja litsentsid“.
+* Wikis ei avaldata isikukoode, kontaktandmeid, terviseinfot ega tuvastatavaid fotosid ilma nõusolekuta.
+
+### Wiki lehed
+
+| Leht | Sisu |
 |---|---|
-| Ühisosa | Projekti eesmärk; seos õppeainete või läbivate teemadega; käikude ja sündmuste loetelu; kokkuvõte |
-| Isiklik osa (2–4 lk) | Oma vastutusala; minu loodud materjal; eneseanalüüs |
-| Kasutatud allikad | APA 7 järgi |
-| Lisad | Fotod (nõusolekuga), kaardid, eelarve; Lisa 8 |
-
-## Vormistus
-
-* A4, Word või Google Docs; esitatakse **PDF-failina**.
-* Times New Roman 12 pt, reavahe 1,5 (tabelid ja loendid 1,0).
-* Veerised: vasak 3 cm, parem 2 cm, üla ja ala 2,5 cm.
-* Tekst rööpjoondusega, lõikude vahel 6 pt.
-* Pealkirjad nummerdatakse (1., 1.1.); sissejuhatust, kokkuvõtet, allikaid ja lisasid ei nummerdata.
-* Pealkiri 1: 16 pt, paks, suurtähed, uuelt lehelt; pealkiri 2: 14 pt, paks; pealkiri 3: 13 pt, paks.
-* Lehekülgi loetakse tiitellehest; number alaserva keskel, tiitellehel nähtamatu.
-* Tabelil on pealkiri kohal, joonisel all; mõlemad nummerdatakse ja neile viidatakse tekstis.
-* Töö ükski osa ei alga ega lõpe joonise, tabeli või loeteluga.
-
-**Keel ja stiil.** Oma tegevust kirjelda esimeses isikus: üksi tehtud töös mina-vormis („küsitlesin“), rühmatöös meie-vormis koos märkega, kes mida tegi („korraldasime küsitluse, mille küsimused koostas Mari“). Allikate sisu edasta neutraalselt („Tamm (2024) leiab…“). Umbisikuline vorm on lubatud, kolmandat isikut („autor võrdleb“) ei soovitata. Töö võib kirjutada eesti, vene või inglise keeles; muukeelse töö tiitellehel on ka eestikeelne pealkiri.
-
-**Esitamine.** Juhendaja laadib töö märtsi viimaseks tööpäevaks kooli Google Drive'i kausta nr 18 „Uurimistöö gümnaasiumis ja loovtöö põhikoolis“. Failinimi: klass_Perekonnanimi_Eesnimi_loovtoo_aasta.pdf, nt `8A_Tamm_Mari_loovtoo_2027.pdf`.
+| Avaleht | Projekti nimi, klass, juhendaja(d); 2–3-lauseline kirjeldus |
+| Eesmärk | Seos õppeainete või läbivate teemadega; tööjaotus |
+| Käigud ja sündmused | Iga käik või sündmus oma alalehel: aeg, koht, eesmärk, mida tehti, fotod (nõusolekuga) |
+| Isiklikud lehed | Iga õpilase vastutusala; tema loodud materjal (ettekanne, ülesanded, fotoreportaaž, eelarve, kaart); eneseanalüüs |
+| Kokkuvõte | Mida klass õppis; eesmärgi täitmine |
+| Allikad ja litsentsid | APA 7 järgi |
+| Tehisaru kasutamine | Lisa 8 tabel wiki lehena |
 
 ## Viitamine
 
@@ -131,13 +139,13 @@ Iga võõras mõte, tsitaat, pilt, heli, video või koodijupp viidatakse. Pilte,
 
 <div class="pae-kaart">
 
-**Õpilasena** valid liigi, teema ja juhendaja; pead ajakavast kinni; peed loovtöö päevikut (Lisa 4); teavitad juhendajat raskustest; esitad töö tähtaegselt ja valmistud kaitsmiseks.
+**Õpilasena** valid liigi, teema ja juhendaja; pead ajakavast kinni; peed tööpäevikut projekti wikis; teavitad juhendajat raskustest; esitad töö tähtaegselt ja valmistud kaitsmiseks.
 
 </div>
 
 <div class="pae-kaart">
 
-**Juhendajana** registreerid teema kausta nr 18; aitad koostada kava ja ajakava; annad tagasisidet vähemalt neljal kohtumisel; otsustad 5. aprilliks kaitsmisele lubamise ja täidad Lisa 5. Klassijuhataja on üldjuhul juhendaja; jagab vastutusalad ja kontrollib, et iga õpilase osa on eristatav. Juhendaja ei ole töö autor ega toimetaja ega kuulu oma juhendatava töö komisjoni.
+**Juhendajana** registreerid teema kausta nr 18; aitad koostada kava ja ajakava; annad tagasisidet vähemalt neljal kohtumisel; otsustad 5. aprilliks kaitsmisele lubamise ja täidad Lisa 5. Vaatad wiki üle vahekokkuvõtete ajal ja salvestad lõpus selle lingi ja koopia kausta nr 18. Klassijuhataja on üldjuhul juhendaja: jagad vastutusalad ja kontrollid, et iga õpilase osa on eristatav. Juhendaja ei ole töö autor ega toimetaja ega kuulu oma juhendatava töö komisjoni.
 
 </div>
 
@@ -145,7 +153,7 @@ Iga võõras mõte, tsitaat, pilt, heli, video või koodijupp viidatakse. Pilte,
 
 Kaitsmine on avalik suuline ettekanne komisjoni ees: üksi tehtud töö puhul **5 minutit** ettekannet, rühmatöö puhul **kuni 8 minutit**, millele järgneb 5 minutit küsimusi. Rühmatöös esineb iga liige ja vastab küsimustele oma osa kohta.
 
-**Esitluse vorm.** Rühmade slaidiesitlused või portfoolio tutvustus; iga õpilane tutvustab oma osa.
+**Esitluse vorm.** Rühmade slaidiesitlused või klassi wiki tutvustus; iga õpilane tutvustab oma osa. Esitluseks võib kasutada ka projekti wikit.
 
 **Soovituslik ülesehitus:** pealkiri ja autor(id) → teema valiku põhjendus → eesmärk → meetod või tööprotsess → tulemused → järeldused ja õpitu → tänu ja allikad (vt Lisa 7).
 
@@ -158,7 +166,7 @@ Loovtööd hinnatakse kahes etapis ja mitteeristavalt: **arvestatud (A)** või *
 | Etapp | Hindaja | Mida hinnatakse | Punktid | Leht |
 |---|---|---|---|---|
 | 1 | Juhendaja | Töö valmimise protsess | 20 | Lisa 5, osa A |
-| 1 | Juhendaja | Kirjalik osa: vormistus, viitamine, allikad | 20 | Lisa 5, osa B |
+| 1 | Juhendaja | Projekti wiki: ülesehitus, dokumenteerimine, viitamine | 20 | Lisa 5, osa B (wiki) |
 | 2 | Kaitsmiskomisjon | Töö sisu ja tulemus | 20 | Lisa 6, osa A |
 | 2 | Kaitsmiskomisjon | Esitlus ja küsimustele vastamine | 20 | Lisa 6, osa B |
 
@@ -178,7 +186,7 @@ Selle liigi juures kasutatakse ainult järgmisi lisasid. Täidetavad Word-vormid
 
 | Lisa | Pealkiri | Kes täidab | Fail |
 |---|---|---|---|
-| 1 | Tiitellehe näidis | Õpilane | [Lisa_1_Tiitellehe_naidis.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_1_Tiitellehe_naidis.docx) |
+| 3 | Projekti wiki ülesehitus | Õpilane | [Lisa_3_Projekti_wiki_ulesehitus.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_3_Projekti_wiki_ulesehitus.docx) |
 | 4 | Loovtöö kokkulepe, ajakava ja päevik | Õpilane ja juhendaja | [Lisa_4_Kokkulepe_ajakava_paevik.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_4_Kokkulepe_ajakava_paevik.docx) |
 | 5 | Juhendaja hinnanguleht | Juhendaja | [Lisa_5_Juhendaja_hinnanguleht.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_5_Juhendaja_hinnanguleht.docx) |
 | 6 | Kaitsmiskomisjoni hinnanguleht | Komisjon | [Lisa_6_Kaitsmiskomisjoni_hinnanguleht.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_6_Kaitsmiskomisjoni_hinnanguleht.docx) |
@@ -189,10 +197,11 @@ Selle liigi juures kasutatakse ainult järgmisi lisasid. Täidetavad Word-vormid
 
 Kas su töö on kaitsmiseks valmis? Märgi, mis on tehtud.
 
-- [[X]] Lisa 4 on allkirjastatud ja teema registreeritud
-- [[X]] Kirjalik osa vastab ülesehitusele ja vormistusnõuetele
-- [[X]] Kõik võõrad materjalid on viidatud APA 7 järgi
-- [[X]] Tehisaru kasutamine on kirjeldatud Lisas 8
+- [[X]] Lisa 4 on allkirjastatud ja wiki link on lisatud
+- [[X]] Wikis on kõik nõutud lehed
+- [[X]] Tööpäevikus on sissekanded kogu õppeaasta kohta
+- [[X]] Igal pildil on allkiri ja võõrad materjalid on viidatud
+- [[X]] Tehisaru kasutamine on kirjeldatud
 - [[X]] Esitlus on valmis ja mahub ajasse
 - [[X]] Oskan selgitada oma panust
 

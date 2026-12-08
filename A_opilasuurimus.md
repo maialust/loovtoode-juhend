@@ -137,7 +137,7 @@ Iga võõras mõte, tsitaat, pilt, heli, video või koodijupp viidatakse. Pilte,
 
 <div class="pae-kaart">
 
-**Juhendajana** registreerid teema kausta nr 18; aitad koostada kava ja ajakava; annad tagasisidet vähemalt neljal kohtumisel; otsustad 5. aprilliks kaitsmisele lubamise ja täidad Lisa 5. Kooskõlastab küsimustiku või intervjuu kava enne andmete kogumist. Juhendaja ei ole töö autor ega toimetaja ega kuulu oma juhendatava töö komisjoni.
+**Juhendajana** registreerid teema kausta nr 18; aitad koostada kava ja ajakava; annad tagasisidet vähemalt neljal kohtumisel; otsustad 5. aprilliks kaitsmisele lubamise ja täidad Lisa 5. Kooskõlastad küsimustiku või intervjuu kava enne andmete kogumist. Juhendaja ei ole töö autor ega toimetaja ega kuulu oma juhendatava töö komisjoni.
 
 </div>
 

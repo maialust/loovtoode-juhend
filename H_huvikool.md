@@ -140,7 +140,7 @@ Iga võõras mõte, tsitaat, pilt, heli, video või koodijupp viidatakse. Pilte,
 
 <div class="pae-kaart">
 
-**Juhendajana** registreerid teema kausta nr 18; aitad koostada kava ja ajakava; annad tagasisidet vähemalt neljal kohtumisel; otsustad 5. aprilliks kaitsmisele lubamise ja täidad Lisa 5. Kinnitab, et huvikooli kursusel valmib loominguline tulemus; suhtleb huvikooli õpetajaga (kaasjuhendaja). Juhendaja ei ole töö autor ega toimetaja ega kuulu oma juhendatava töö komisjoni.
+**Juhendajana** registreerid teema kausta nr 18; aitad koostada kava ja ajakava; annad tagasisidet vähemalt neljal kohtumisel; otsustad 5. aprilliks kaitsmisele lubamise ja täidad Lisa 5. Kinnitad, et huvikooli kursusel valmib loominguline tulemus; suhtled huvikooli õpetajaga (kaasjuhendaja). Juhendaja ei ole töö autor ega toimetaja ega kuulu oma juhendatava töö komisjoni.
 
 </div>
 

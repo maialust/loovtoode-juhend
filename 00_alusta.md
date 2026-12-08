@@ -37,12 +37,12 @@ Põhikooli III kooliaste: loovtöö koostamine, vormistamine ja hindamine
 | [D. Minifirma (JA Eesti)](https://liascript.github.io/course/?https://raw.githubusercontent.com/maialust/loovtoode-juhend/main/D_minifirma.md) | Õppeaasta jooksul tegutsenud ja lõpetatud minifirma. | Meeskond JA Eesti reeglite järgi |
 | [E. Teaduskooli osalusformaat](https://liascript.github.io/course/?https://raw.githubusercontent.com/maialust/loovtoode-juhend/main/E_teaduskool.md) | Tartu Ülikooli teaduskooli kursusel tehtud uurimuslik või praktiline ülesanne. | 1–3 õpilast, igaühel oma tõend |
 | [F. Ainevõistluse või konkursi töö](https://liascript.github.io/course/?https://raw.githubusercontent.com/maialust/loovtoode-juhend/main/F_voistlustoo.md) | Töö, millega õpilane saavutas üleriigilisel võistlusel 1.–6. koha või osales rahvusvahelises voorus. | Võistluse reeglite järgi |
-| [G. Klassi ühisprojekt](https://liascript.github.io/course/?https://raw.githubusercontent.com/maialust/loovtoode-juhend/main/G_klassiprojekt.md) | Õppeaasta jooksul korraldatud õppekäikude, reiside või sündmuste sari ja klassi portfoolio. | Klass või klassi rühm; iga õpilast hinnatakse eraldi |
+| [G. Klassi ühisprojekt](https://liascript.github.io/course/?https://raw.githubusercontent.com/maialust/loovtoode-juhend/main/G_klassiprojekt.md) | Õppeaasta jooksul korraldatud õppekäikude, reiside või sündmuste sari ja klassi wiki. | Klass või klassi rühm; iga õpilast hinnatakse eraldi |
 | [H. Huvikooli kursus](https://liascript.github.io/course/?https://raw.githubusercontent.com/maialust/loovtoode-juhend/main/H_huvikool.md) | Huvikoolis läbitud kursus ja selle käigus valminud tööd või esitus. | 1 õpilane või rühm (kuni 4); iga liige eraldi |
 
 ## Mis on loovtöö
 
-Loovtöö on juhendatud õppeprotsess, mille tulemusena valmib õpilase uurimus, toode, teos, sündmus või digilahendus koos kirjaliku osa ja kaitsmisega. Loovtöö lähtub põhikooli riikliku õppekava läbivatest teemadest või lõimib vähemalt kaht õppeainet. Loovtöö tehakse üldjuhul 8. klassis ja selle tegemine on põhikooli lõpetamise tingimus.
+Loovtöö on juhendatud õppeprotsess, mille tulemusena valmib õpilase uurimus, toode, teos, sündmus või digilahendus koos kirjaliku osa või projekti wiki ja kaitsmisega. Projektiliikidel (B, C, D, G) dokumenteeritakse kogu töö wikis. Loovtöö lähtub põhikooli riikliku õppekava läbivatest teemadest või lõimib vähemalt kaht õppeainet. Loovtöö tehakse üldjuhul 8. klassis ja selle tegemine on põhikooli lõpetamise tingimus.
 
 Loovtööd hinnatakse kahes etapis: **juhendaja** (protsess ja kirjalik osa, kuni 40 p) ja **kaitsmiskomisjon** (sisu ja esitlus, kuni 40 p). Tulemus on arvestatud või mittearvestatud.
 

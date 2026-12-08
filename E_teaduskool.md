@@ -139,7 +139,7 @@ Iga võõras mõte, tsitaat, pilt, heli, video või koodijupp viidatakse. Pilte,
 
 <div class="pae-kaart">
 
-**Juhendajana** registreerid teema kausta nr 18; aitad koostada kava ja ajakava; annad tagasisidet vähemalt neljal kohtumisel; otsustad 5. aprilliks kaitsmisele lubamise ja täidad Lisa 5. Kinnitab Teaduskooli kursuse sobivuse 20. oktoobriks; peab koolis konsultatsioone kursuse kõrval. Juhendaja ei ole töö autor ega toimetaja ega kuulu oma juhendatava töö komisjoni.
+**Juhendajana** registreerid teema kausta nr 18; aitad koostada kava ja ajakava; annad tagasisidet vähemalt neljal kohtumisel; otsustad 5. aprilliks kaitsmisele lubamise ja täidad Lisa 5. Kinnitad Teaduskooli kursuse sobivuse 20. oktoobriks; pead koolis konsultatsioone kursuse kõrval. Juhendaja ei ole töö autor ega toimetaja ega kuulu oma juhendatava töö komisjoni.
 
 </div>
 
