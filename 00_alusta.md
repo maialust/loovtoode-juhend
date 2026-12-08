@@ -1,6 +1,6 @@
 <!--
 author:   Maia Lust
-version:  0.2.0
+version:  0.2.1
 language: et
 logo:     https://raw.githubusercontent.com/maialust/loovtoode-juhend/main/logo.png
 comment:  Tallinna Pae Gümnaasiumi põhikooli loovtööde juhend: vali oma loovtöö liik.
@@ -57,7 +57,7 @@ Loovtööd hinnatakse kahes etapis: **juhendaja** (protsess ja kirjalik osa, kun
 | PRÕK lisa 12 „Ettevõtlusõpetus“ | p 1.1, 1.3 | Minifirma loovtööna |
 | Põhikooli lihtsustatud riiklik õppekava | § 2 lg 2 | Lihtsustatud õppes ei ole loovtöö lõpetamise tingimus |
 
-## Täielik juhend ja kõik lisad
+## Põhidokument ja lisad
 
-Juhendajatele ja koordinaatorile: kogu juhend on failis [Tallinna_Pae_Gumnaasiumi_loovtoode_juhend.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Tallinna_Pae_Gumnaasiumi_loovtoode_juhend.docx).
+Kooli kinnitatud põhidokument (ühised nõuded, ajakava, hindamine ja lisad) on failis [Tallinna_Pae_Gumnaasiumi_loovtoode_juhend.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Tallinna_Pae_Gumnaasiumi_loovtoode_juhend.docx).
 

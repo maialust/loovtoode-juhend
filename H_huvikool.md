@@ -1,6 +1,6 @@
 <!--
 author:   Maia Lust
-version:  0.2.0
+version:  0.2.1
 language: et
 logo:     https://raw.githubusercontent.com/maialust/loovtoode-juhend/main/logo.png
 comment:  Tallinna Pae Gümnaasiumi põhikooli loovtöö juhend: Huvikooli kursus.
