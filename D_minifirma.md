@@ -1,6 +1,6 @@
 <!--
 author:   Maia Lust
-version:  0.2.2
+version:  0.2.3
 language: et
 logo:     https://raw.githubusercontent.com/maialust/loovtoode-juhend/main/logo.png
 comment:  Tallinna Pae Gümnaasiumi põhikooli loovtöö juhend: Minifirma (JA Eesti).
@@ -155,7 +155,7 @@ Kaitsmine on avalik suuline ettekanne komisjoni ees: üksi tehtud töö puhul **
 
 ## Hindamine
 
-Loovtööd hinnatakse kahes etapis ja mitteeristavalt: **arvestatud (A)** või **mittearvestatud (MA)**. Töö on arvestatud, kui koondtulemus on vähemalt **40 punkti 80-st** ja kumbki etapp vähemalt **16 punkti**.
+Loovtööd hinnatakse kahes etapis ja mitteeristavalt: **arvestatud (A)** või **mittearvestatud (MA)**. Töö on arvestatud, kui õpilane saab nii juhendajalt kui ka kaitsmiskomisjonilt vähemalt **20 punkti 40-st** ehk kokku vähemalt 40 punkti 80-st.
 
 | Etapp | Hindaja | Mida hinnatakse | Punktid | Leht |
 |---|---|---|---|---|
