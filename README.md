@@ -15,4 +15,4 @@ Põhikooli III kooliastme loovtööde juhend LiaScripti kursusena. Autor: Maia L
 | G. Klassi ühisprojekt | https://liascript.github.io/course/?https://raw.githubusercontent.com/maialust/loovtoode-juhend/main/G_klassiprojekt.md |
 | H. Huvikooli kursus | https://liascript.github.io/course/?https://raw.githubusercontent.com/maialust/loovtoode-juhend/main/H_huvikool.md |
 
-Word-failid (juhend ja lisad 1–8) on samas hoidlas.
+Word-failid (juhend ja lisad 1–9) on samas hoidlas.

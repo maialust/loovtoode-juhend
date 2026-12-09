@@ -1,6 +1,6 @@
 <!--
 author:   Maia Lust
-version:  0.2.1
+version:  0.2.2
 language: et
 logo:     https://raw.githubusercontent.com/maialust/loovtoode-juhend/main/logo.png
 comment:  Tallinna Pae Gümnaasiumi põhikooli loovtöö juhend: Digiloovtöö.
@@ -27,8 +27,8 @@ See kursus sisaldab ainult seda, mida vajad, kui sinu loovtöö liik on **Digilo
 |---|---|
 | **Mis valmib** | Toimiv digilahendus: animatsioon, veebidisain, rakendus või mäng, robootika, asjade internet, liitreaalsus, küberturbe lahendus või tarkvara prototüüp. |
 | **Tegijad** | 2–4 õpilast (meeskond); üksi juhendaja põhjendusel |
-| **Dokumenteerimine** | Projekti wiki (Lisa 3) |
-| **Lisad** | Lisa 3, Lisa 4, Lisa 5, Lisa 6, Lisa 7, Lisa 8 |
+| **Dokumenteerimine** | Projekti wiki (Lisa 9) |
+| **Lisad** | Lisa 4, Lisa 5, Lisa 6, Lisa 7, Lisa 8, Lisa 9 |
 
 Loovtöö tegemine III kooliastmes on põhikooli lõpetamise tingimus (põhikooli riiklik õppekava § 15 lg 8 ja § 23 lg 1).
 
@@ -196,12 +196,12 @@ Selle liigi juures kasutatakse ainult järgmisi lisasid. Täidetavad Word-vormid
 
 | Lisa | Pealkiri | Kes täidab | Fail |
 |---|---|---|---|
-| 3 | Projekti wiki ülesehitus | Õpilane | [Lisa_3_Projekti_wiki_ulesehitus.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_3_Projekti_wiki_ulesehitus.docx) |
 | 4 | Loovtöö kokkulepe, ajakava ja päevik | Õpilane ja juhendaja | [Lisa_4_Kokkulepe_ajakava_paevik.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_4_Kokkulepe_ajakava_paevik.docx) |
 | 5 | Juhendaja hinnanguleht | Juhendaja | [Lisa_5_Juhendaja_hinnanguleht.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_5_Juhendaja_hinnanguleht.docx) |
 | 6 | Kaitsmiskomisjoni hinnanguleht | Komisjon | [Lisa_6_Kaitsmiskomisjoni_hinnanguleht.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_6_Kaitsmiskomisjoni_hinnanguleht.docx) |
 | 7 | Kaitsmisettekande ülesehitus ja meelespea | Õpilane | [Lisa_7_Kaitsmisettekande_meelespea.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_7_Kaitsmisettekande_meelespea.docx) |
 | 8 | Tehisaru kasutamise kirjeldus | Õpilane | [Lisa_8_Tehisaru_kasutamise_kirjeldus.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_8_Tehisaru_kasutamise_kirjeldus.docx) |
+| 9 | Digiloovtöö wiki ülesehitus | Õpilane | [Lisa_9_Digiloovtoo_wiki.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_9_Digiloovtoo_wiki.docx) |
 
 ## Enesekontroll
 

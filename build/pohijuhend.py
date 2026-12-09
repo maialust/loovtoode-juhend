@@ -26,23 +26,24 @@ DL = "https://github.com/maialust/loovtoode-juhend/raw/main/"
 
 LIIGID = [
     ("A", "Õpilasuurimus", "Uurimus ja järeldused", "Kirjalik töö (PDF)", "A_opilasuurimus.md"),
-    ("B", "Praktiline või loominguline töö", "Ese, teos, sündmus või õppematerjal", "Projekti wiki", "B_praktiline_too.md"),
+    ("B", "Praktiline või loominguline töö", "Ese, teos, sündmus või õppematerjal", "Kirjalik aruanne (PDF)", "B_praktiline_too.md"),
     ("C", "Digiloovtöö", "Digilahendus (PRÕK lisa 10)", "Projekti wiki", "C_digiloovtoo.md"),
-    ("D", "Minifirma (JA Eesti)", "Õppeaasta tegutsenud minifirma", "Minifirma wiki", "D_minifirma.md"),
+    ("D", "Minifirma (JA Eesti)", "Õppeaasta tegutsenud minifirma", "Tegevusaruanne ja eneseanalüüs (PDF)", "D_minifirma.md"),
     ("E", "Teaduskooli osalusformaat", "TÜ teaduskooli kursuse ülesanne", "Aruanne (PDF)", "E_teaduskool.md"),
     ("F", "Ainevõistluse või konkursi töö", "Võistlusel esitatud töö", "Võistlustöö ja tõend", "F_voistlustoo.md"),
-    ("G", "Klassi ühisprojekt", "Õppekäikude või sündmuste sari", "Klassi wiki", "G_klassiprojekt.md"),
+    ("G", "Klassi ühisprojekt", "Õppekäikude või sündmuste sari", "Portfoolio ja isiklik osa (PDF)", "G_klassiprojekt.md"),
     ("H", "Huvikooli kursus", "Huvikoolis valminud tööd või esitus", "Aruanne ja portfoolio (PDF)", "H_huvikool.md"),
 ]
 LISAD = [
-    (1, "Tiitellehe näidis (A, E, H)", "Lisa_1_Tiitellehe_naidis.docx"),
+    (1, "Tiitellehe näidis (kõik kirjalikud tööd)", "Lisa_1_Tiitellehe_naidis.docx"),
     (2, "Õpilasuurimuse struktuur (A)", "Lisa_2_Opilasuurimuse_struktuur.docx"),
-    (3, "Projekti wiki ülesehitus (B, C, D, G)", "Lisa_3_Projekti_wiki_ulesehitus.docx"),
+    (3, "Praktilise töö aruande struktuur (B)", "Lisa_3_Praktilise_too_aruanne.docx"),
     (4, "Loovtöö kokkulepe, ajakava ja päevik", "Lisa_4_Kokkulepe_ajakava_paevik.docx"),
     (5, "Juhendaja hinnanguleht", "Lisa_5_Juhendaja_hinnanguleht.docx"),
     (6, "Kaitsmiskomisjoni hinnanguleht", "Lisa_6_Kaitsmiskomisjoni_hinnanguleht.docx"),
     (7, "Kaitsmisettekande ülesehitus ja meelespea", "Lisa_7_Kaitsmisettekande_meelespea.docx"),
     (8, "Tehisaru kasutamise kirjeldus", "Lisa_8_Tehisaru_kasutamise_kirjeldus.docx"),
+    (9, "Digiloovtöö wiki ülesehitus (C)", "Lisa_9_Digiloovtoo_wiki.docx"),
 ]
 
 
@@ -234,12 +235,12 @@ table(doc, [("Tähtaeg", "Tegevus", "Vastutaja"),
             ("20. oktoober", "Liik, teema ja juhendaja valitud; kokkulepe (Lisa 4) allkirjastatud ja teema registreeritud", "Õpilane, juhendaja"),
             ("15. detsember", "1. vahekokkuvõte", "Õpilane, juhendaja"),
             ("28. veebruar", "2. vahekokkuvõte", "Õpilane, juhendaja"),
-            ("Märtsi viimane tööpäev", "Lõplik töö või wiki ja esitlus esitatud", "Õpilane, juhendaja"),
+            ("Märtsi viimane tööpäev", "Lõplik töö (digiloovtöös wiki) ja esitlus esitatud", "Õpilane, juhendaja"),
             ("5. aprill", "Juhendaja hinnang (Lisa 5) ja kaitsmisele lubamine", "Juhendaja"),
             ("Aprill", "Kaitsmine", "Kaitsmiskomisjon"),
             ("Mai", "Järelkaitsmine", "Kaitsmiskomisjon")], [3.6, 8.6, 3.8])
 point(doc, "3.2.", "Liigi erisused (nt minifirma kaitsmine mais, Teaduskooli ja huvikooli kursuse alustamine) on liigijuhendis. Kui tähtaeg langeb puhkepäevale, kehtib järgmine tööpäev. Kaitsmise ja järelkaitsmise kuupäevad kinnitab direktor käskkirjaga.")
-point(doc, "3.3.", "Juhendaja registreerib teema ja kokkuleppe kooli Google Drive'i kaustas nr 18 „Uurimistöö gümnaasiumis ja loovtöö põhikoolis“ [VERIFY: kausta nimi]. Samasse kausta salvestatakse lõplik töö või wiki koopia ning hindamislehed.")
+point(doc, "3.3.", "Juhendaja registreerib teema ja kokkuleppe kooli Google Drive'i kaustas nr 18 „Uurimistöö gümnaasiumis ja loovtöö põhikoolis“ [VERIFY: kausta nimi]. Samasse kausta salvestatakse lõplik töö või digiloovtöö wiki koopia ning hindamislehed.")
 
 h1(doc, "4. Juhendamine ja vastutus")
 point(doc, "4.1.", "Juhendaja on kooli õpetaja. Väline kaasjuhendaja (nt JA Eesti mentor, Teaduskooli õppejõud, huvikooli õpetaja) on lubatud. Üks õpetaja juhendab õppeaastas kuni viit loovtööd [VERIFY: kooli otsus].")
@@ -259,7 +260,7 @@ point(doc, "6.2.", "Esitluse vorm ja liigi erisused on liigijuhendis, ettekande 
 h1(doc, "7. Hindamine")
 point(doc, "7.1.", "Loovtööd hinnatakse mitteeristavalt (arvestatud / mittearvestatud) kahes etapis:")
 table(doc, [("Etapp", "Hindaja", "Mida hinnatakse", "Punktid"),
-            ("1", "Juhendaja (Lisa 5)", "Töö valmimise protsess; kirjalik töö või wiki", "20 + 20"),
+            ("1", "Juhendaja (Lisa 5)", "Töö valmimise protsess; kirjalik töö (digiloovtöös wiki)", "20 + 20"),
             ("2", "Kaitsmiskomisjon (Lisa 6)", "Töö sisu ja tulemus; esitlus ja küsimustele vastamine", "20 + 20")], [1.6, 4.4, 7.4, 2.6])
 point(doc, "7.2.", "Töö on arvestatud, kui õpilane saab kokku vähemalt 40 punkti 80-st ning nii juhendajalt kui ka kaitsmiskomisjonilt vähemalt 16 punkti 40-st.")
 point(doc, "7.3.", "Võistlustöö (liik F) puhul punkte ei anta. Kaitsmiskomisjon otsustab diplomi või tõendi ja võistlustöö alusel, kas töö on arvestatud.")
