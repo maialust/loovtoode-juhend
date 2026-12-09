@@ -1,6 +1,6 @@
 <!--
 author:   Maia Lust
-version:  0.2.3
+version:  0.2.4
 language: et
 logo:     https://raw.githubusercontent.com/maialust/loovtoode-juhend/main/logo.png
 comment:  Tallinna Pae Gümnaasiumi põhikooli loovtöö juhend: Digiloovtöö.
@@ -27,7 +27,7 @@ See kursus sisaldab ainult seda, mida vajad, kui sinu loovtöö liik on **Digilo
 |---|---|
 | **Mis valmib** | Toimiv digilahendus: animatsioon, veebidisain, rakendus või mäng, robootika, asjade internet, liitreaalsus, küberturbe lahendus või tarkvara prototüüp. |
 | **Tegijad** | 2–4 õpilast (meeskond); üksi juhendaja põhjendusel |
-| **Dokumenteerimine** | Projekti wiki (Lisa 9) |
+| **Dokumenteerimine** | Digiloovtöö raport projekti wikina (Lisa 9) |
 | **Lisad** | Lisa 4, Lisa 5, Lisa 6, Lisa 7, Lisa 8, Lisa 9 |
 
 Loovtöö tegemine III kooliastmes on põhikooli lõpetamise tingimus (põhikooli riiklik õppekava § 15 lg 8 ja § 23 lg 1).
@@ -50,7 +50,7 @@ Kui tähtaeg langeb puhkepäevale, kehtib järgmine tööpäev. Juhendaja ja õp
 
 ## Nõuded
 
-Digiloovtöö on põhikooli riikliku õppekava lisas 10 „Informaatika“ kirjeldatud III kooliastme õppevorm: **praktiline rühmatööprojekt, milles informaatikateadmisi rakendatakse elulise probleemi lahendamiseks**. Kool arvestab sellist projekti loovtööna, kui see vastab ka käesoleva juhendi nõuetele.
+Digiloovtöö on põhikooli riikliku õppekava lisas 10 „Informaatika“ kirjeldatud III kooliastme õppevorm: **praktiline rühmatööprojekt, milles informaatikateadmisi rakendatakse elulise probleemi lahendamiseks**. Kool arvestab sellist projekti loovtööna, kui see vastab ka käesoleva juhendi nõuetele. Ainekava õpitulemused ja nende tõendamine loovtöös on Lisas 9.
 
 * **Väljundid** ainekava järgi: animatsioon, küberturvalisuse lahendus, veebidisain, asjade internet, robootika, liitreaalsus või tarkvara prototüüp; lisaks programmeerimine (mäng, rakendus, animatsioon, kunst), multimeedia, küberhügieen ja lahendus elulises kontekstis.
 * **Disainmõtlemine:** probleemi ja kasutajate vajaduste määratlemine → ideed → prototüüp → katsetamine → tagasiside.
@@ -65,7 +65,7 @@ Digiloovtöö on põhikooli riikliku õppekava lisas 10 „Informaatika“ kirje
 
 ## Projekti wiki
 
-Projekt dokumenteeritakse **wikis kogu õppeaasta jooksul**. Wiki asendab tiitellehte ja kirjalikku PDF-tööd: tiitellehe andmed on wiki avalehel ning wiki näitab nii tulemust kui ka seda, kuidas töö valmis.
+Ainekava nõuab digiloovtöö raportit; koolis koostatakse see projekti wikina. Projekt dokumenteeritakse **wikis kogu õppeaasta jooksul**. Wiki asendab tiitellehte ja kirjalikku PDF-tööd: tiitellehe andmed on wiki avalehel ning wiki näitab nii tulemust kui ka seda, kuidas töö valmis.
 
 **Keskkond.** Valik on vaba, nt Google Sites kooli kontoga, GitHubi wiki või muu wiki-keskkond juhendaja nõusolekul. Keskkond peab olema lingiga avatav juhendajale ja kaitsmiskomisjonile ning järgima platvormi vanusepiiranguid ja kooli andmekaitse nõudeid. Soovitatav on keskkond, mis näitab muudatuste ajalugu: rühmatöös näitab see iga liikme panust.
 
@@ -201,7 +201,7 @@ Selle liigi juures kasutatakse ainult järgmisi lisasid. Täidetavad Word-vormid
 | 6 | Kaitsmiskomisjoni hinnanguleht | Komisjon | [Lisa_6_Kaitsmiskomisjoni_hinnanguleht.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_6_Kaitsmiskomisjoni_hinnanguleht.docx) |
 | 7 | Kaitsmisettekande ülesehitus ja meelespea | Õpilane | [Lisa_7_Kaitsmisettekande_meelespea.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_7_Kaitsmisettekande_meelespea.docx) |
 | 8 | Tehisaru kasutamise kirjeldus | Õpilane | [Lisa_8_Tehisaru_kasutamise_kirjeldus.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_8_Tehisaru_kasutamise_kirjeldus.docx) |
-| 9 | Digiloovtöö wiki ülesehitus | Õpilane | [Lisa_9_Digiloovtoo_wiki.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_9_Digiloovtoo_wiki.docx) |
+| 9 | Digiloovtöö juhend (informaatika ainekava järgi) | Õpilane ja juhendaja | [Lisa_9_Digiloovtoo_juhend.docx](https://github.com/maialust/loovtoode-juhend/raw/main/Lisa_9_Digiloovtoo_juhend.docx) |
 
 ## Enesekontroll
 

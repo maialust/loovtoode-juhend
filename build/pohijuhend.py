@@ -43,7 +43,7 @@ LISAD = [
     (6, "Kaitsmiskomisjoni hinnanguleht", "Lisa_6_Kaitsmiskomisjoni_hinnanguleht.docx"),
     (7, "Kaitsmisettekande ülesehitus ja meelespea", "Lisa_7_Kaitsmisettekande_meelespea.docx"),
     (8, "Tehisaru kasutamise kirjeldus", "Lisa_8_Tehisaru_kasutamise_kirjeldus.docx"),
-    (9, "Digiloovtöö wiki ülesehitus (C)", "Lisa_9_Digiloovtoo_wiki.docx"),
+    (9, "Digiloovtöö juhend informaatika ainekava järgi (C)", "Lisa_9_Digiloovtoo_juhend.docx"),
 ]
 
 
